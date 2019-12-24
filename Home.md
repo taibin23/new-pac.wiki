@@ -1,4 +1,4 @@
-Home
+https://github.com/Alvin9999/new-pac/wiki
 自由上网 edited this page 3 days ago · 1245 revisions
 自由上网方法
 希望大家都能够突破网络封锁，获得真相！天佑中华，天佑善良人！请多帮助身边的朋友。
